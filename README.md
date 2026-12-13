@@ -17,6 +17,16 @@ Retrievable code knowledge base for AI-assisted development. Keeps generated cod
 
 ---
 
+#### 🧪 Other Projects
+
+**[xinghuo-zhijiao](https://github.com/XuShan-Lyann/xinghuo-zhijiao)** · `Python` `Gradio` `MCP`
+AI teaching-pack generator for county and rural schools: pick grade, subject, textbook edition and topic, get a ready-to-use lesson plan (Word) plus slide deck (PPT). Built for an AI innovation competition, with mock / LLM / ADP runtime modes.
+
+**[silverguide](https://github.com/XuShan-Lyann/silverguide)** · `TypeScript` `Vue 3` `Vite` `Tailwind`
+Digital-literacy learning assistant for older adults — guided, accessibility-first practice for everyday smartphone scenarios.
+
+---
+
 #### 🌍 Open Source
 
 - Contributor to **[multica-ai/multica](https://github.com/multica-ai/multica)**
