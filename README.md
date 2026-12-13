@@ -1,16 +1,40 @@
-## Hi there 👋
+### Hi, I'm XuShan-Lyann 👋
 
-<!--
-**XuShan-Lyann/XuShan-Lyann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science & AI undergraduate focused on **AI Infrastructure**, **backend systems**, and **LLM engineering** — mostly writing Go, Java, and Python.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🚀 Featured Projects
+
+**[Agent-Organization-OS](https://github.com/XuShan-Lyann/Agent-Organization-OS)** · `Go`
+Go-based autonomous multi-agent orchestration control plane and Command Center. Instead of a single chat window, it decouples agent identity, runtime, roles, sessions, tasks, artifacts, permissions, and auditing, then orchestrates them through one unified control plane.
+
+**[spring-boot-llm-guard](https://github.com/XuShan-Lyann/spring-boot-llm-guard)** · `Java 21` `Spring Boot 3`
+Lightweight, non-intrusive LLM call governance starter: multi-provider failover, JSON self-repair, token rate limiting, and structured audit logging — drop it in, keep your existing client code.
+
+**[Personal-Code-Knowledge-Base-MVP](https://github.com/XuShan-Lyann/Personal-Code-Knowledge-Base-MVP)** · `Python`
+Retrievable code knowledge base for AI-assisted development. Keeps generated code consistent with one set of naming, layering, error-handling and test conventions, preserves reusable architecture decisions, and retrieves only the context actually relevant to a task.
+
+---
+
+#### 🌍 Open Source
+
+- Contributor to **[multica-ai/multica](https://github.com/multica-ai/multica)**
+- Collaborator on **[Lee-xeo/Claude-Cage](https://github.com/Lee-xeo/Claude-Cage)**
+
+---
+
+#### 🛠 Tech Stack
+
+| | |
+|---|---|
+| **Languages** | Java 21 · Go · Python · TypeScript |
+| **Backend & AI** | Spring Boot 3 · REST / WebSocket · MCP · LLM governance · agent orchestration |
+| **Tooling** | Docker · GitHub Actions · Maven · Gradle · Git |
+
+---
+
+#### 📫 Connect
+
+- Email: `19022490136@163.com`
+- Open to **2027 summer internship** opportunities in backend / AI infrastructure / LLM engineering, and to open-source collaboration.
