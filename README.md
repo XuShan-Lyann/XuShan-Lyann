@@ -29,7 +29,7 @@ Digital-literacy learning assistant for older adults — guided, accessibility-f
 
 #### 🌍 Open Source
 
-- Contributor to **[multica-ai/multica](https://github.com/multica-ai/multica)**
+- **Multica contributor** · Made squad archiving and assignment transfers atomic, with PostgreSQL tests for successful transfers and rollback ([#12039](https://github.com/multica-ai/multica/pull/12039), shipped in v0.16.1).
 - Collaborator on **[Lee-xeo/Claude-Cage](https://github.com/Lee-xeo/Claude-Cage)**
 
 ---
