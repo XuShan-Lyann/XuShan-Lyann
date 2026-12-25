@@ -31,6 +31,7 @@ Digital-literacy learning assistant for older adults — guided, accessibility-f
 
 - **Multica contributor** · Made squad archiving and assignment transfers atomic, with PostgreSQL tests for successful transfers and rollback ([#12039](https://github.com/multica-ai/multica/pull/12039), shipped in v0.16.1).
 - **[Claude-Cage](https://github.com/Lee-xeo/Claude-Cage) collaborator** · Fixed three test imports on Windows by converting file paths to `file:` URLs ([#1473](https://github.com/Lee-xeo/Claude-Cage/pull/1473)).
+- **[Pydantic AI](https://github.com/pydantic/pydantic-ai) contributor** · Corrected Pax workspace authority documentation ([#18731](https://github.com/pydantic/pydantic-ai/pull/18731)); patch adopted and credited in maintainer [PR #20227](https://github.com/pydantic/pydantic-ai/pull/20227) (pending merge).
 
 ---
 
