@@ -2,6 +2,8 @@
 
 Computer Science & AI undergraduate focused on **AI Infrastructure**, **backend systems**, and **LLM engineering** — mostly writing Go, Java, and Python.
 
+**[Engineering portfolio ↗](https://xushan-lyann.github.io/?lang=en)** · [中文版](https://xushan-lyann.github.io/) · [One-page PDF](https://xushan-lyann.github.io/XuShan-Lyann-EN.pdf)
+
 ---
 
 #### 🚀 Featured Projects
